@@ -1,43 +1,38 @@
-### Hi there Developers 👋 I'm André Costa
+# André Chagas
 
-- 🔭 I’m currently working on make a career transition to Software Developer
-- 🌱 Currently now improving skills at HTML, CSS, Python, javascript, DeVops and studying more... 
-- 👯 I’m looking to collaborate on a company to get start
+**DevOps em formação · Automação · Infraestrutura como código**
 
-    <p align="left">
-    <h3 align="left">Connect with me:</h3>
-    <a href="https://linkedin.com/in/andré-costa-b11917239" target="_blank"><img align="center" src="https://github.com/ded3v/ded3v/blob/main/linkedin.png?raw=true" alt="ded3v" height="30" width="40" /></a>
-       </a>
-</p>
+Sou de Recife/PE e estou em transição para tecnologia. Na formação **FAP DevOps — Turma 5**, desenvolvo laboratórios com Linux, pipelines, máquinas virtuais, containers e cloud.
 
-```javascript
-class Programmer {
-   constructor() {
+Minha experiência na gestão de uma corretora de seguros me aproximou de um problema que quero resolver com tecnologia: reduzir tarefas repetitivas e tornar os processos mais confiáveis.
 
-   }
-}
-```
+## Projetos em destaque
 
+| Projeto | O que você encontra |
+| --- | --- |
+| [Vagrant + Jenkins](https://github.com/ded3v/vagrant-jenkins-cicd) | Duas VMs Ubuntu, provisionamento em Shell, testes com Jest e transferência da aplicação Node.js por SSH/SCP |
+| [CI para uma API Node.js](https://github.com/ded3v/jenkins-nodejs-ci) | Pipeline declarativa no Jenkins e integração contínua no GitHub Actions, com testes de endpoints |
+| [Laboratórios FAP](https://github.com/ded3v/devops-aponti-labs) | Exercícios de Git, Docker, Vagrant e Terraform organizados por tecnologia |
+| [Password Analyzer](https://github.com/ded3v/password-analyzer) | Biblioteca Python com análise de senhas por regras, exemplos e testes unitários |
+| [Automação da turma FAP](https://github.com/ded3v/aponti-fap-devops-turma5-2026) | Contribuição em um projeto colaborativo com geração de README, testes e GitHub Actions |
 
-<h3 align="left">Languages and Tools:</h3>
+## Tecnologias que venho praticando
 
-<h4 align="left">High Skill:</h4>
+**Infraestrutura e automação**  
+`Linux` `Bash` `Vagrant` `Ansible` `Terraform`
 
-<a href="https://stackshare.io/python" target="_blank">
-    <img src="https://github.com/devicons/devicon/raw/master/icons/python/python-original.svg" alt="python" width="40" height="40" />
-</a>
+**Pipelines e containers**  
+`Git` `GitHub Actions` `Jenkins` `Docker`
 
-<a href="https://stackshare.io/javascript" target="_blank">
-    <img src="https://github.com/devicons/devicon/raw/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
-</a>
+**Aplicações e testes**  
+`Python` `JavaScript` `Node.js` `Jest` `Supertest`
 
-<h4 align="left">Low Skill:</h4>
+Também desenvolvi exercícios de infraestrutura com **AWS S3** e **Google Cloud Storage** usando Terraform.
 
-<a href="https://stackshare.io/rails" target="_blank">
-    <img src="https://github.com/devicons/devicon/raw/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40" />
-</a>
+## Próximos passos
 
-<a href="https://stackshare.io/ruby" target="_blank">
-    <img src="https://github.com/devicons/devicon/raw/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40" />
-</a>
+Aprofundar Kubernetes, observabilidade e segurança em pipelines; evoluir os laboratórios para ambientes com deploy e validação automatizados.
 
+Busco minha primeira oportunidade na área de DevOps, com disposição para aprender, documentar e contribuir com a equipe.
+
+[LinkedIn](https://www.linkedin.com/in/andré-costa-b11917239) · [Projetos no GitHub](https://github.com/ded3v?tab=repositories)

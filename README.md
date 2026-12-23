@@ -1,4 +1,4 @@
-# Hello there!, sou André Chagas!
+# Hello there! Sou André Chagas!
 
 Recife, PE
 

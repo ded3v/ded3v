@@ -1,6 +1,6 @@
-# Oi, sou André Chagas!
+# Hello there!, sou André Chagas!
 
-Recife, PE · DevOps em formação (FAP — Aponti Academy, Turma 5)
+Recife, PE
 
 Vim da rotina administrativa de uma corretora de seguros, onde comecei a perceber quanto tempo a gente perde com tarefas repetitivas. Foi daí que cresceu meu interesse por automação e infraestrutura.
 
@@ -33,6 +33,6 @@ O trabalho avançou para a segunda fase do Prêmio de Escrita Acadêmica da Apon
 
 Tenho praticado **Linux, Git, Bash, Python, Docker, Jenkins, GitHub Actions, Vagrant, Ansible e Terraform**. Também venho explorando Kubernetes, observabilidade e segurança em pipelines.
 
-Quero continuar aprendendo em um ambiente de equipe. Busco minha primeira oportunidade em **DevOps, infraestrutura ou automação**, onde possa contribuir, ouvir quem já tem experiência e evoluir na prática.
+Quero continuar aprendendo em um ambiente de equipe. Oportunidades em **DevOps, infraestrutura ou automação, programação, desenvolvimento ou gestão**, ou qualquer área relacionada onde possa contribuir, ouvir quem já tem experiência e evoluir na prática.
 
 [LinkedIn](https://www.linkedin.com/in/andré-costa-b11917239) · [Todos os repositórios](https://github.com/ded3v?tab=repositories)
